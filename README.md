@@ -1,20 +1,19 @@
 # Mohamed Awad – Portfolio
 
-React + Vite personal website.
+Plain HTML, CSS and JavaScript personal website. No build step.
 
 ## Run locally
+Open `index.html` in a browser, or serve the folder:
 ```bash
-npm install
-npm run dev
+python3 -m http.server 8000
 ```
-
-## Build & deploy
-```bash
-npm run build   # outputs to dist/
-```
-Upload `dist/` to Netlify, or import the repo into Vercel (framework: Vite).
 
 ## Edit content
-- Text, skills, jobs: `src/data.js` and `src/App.jsx`
-- Photo: replace `public/photo.jpg`
-- Colours and layout: `src/styles.css`
+- Text, skills, jobs: `index.html`
+- Photo: replace `photo.jpg`
+- Colours and layout: `style.css`
+- Animations (background, typing effect): `script.js`
+
+## Deploy
+Pushes to `main` deploy automatically to GitHub Pages via `.github/workflows/deploy.yml`
+(Settings → Pages → Source: GitHub Actions).
