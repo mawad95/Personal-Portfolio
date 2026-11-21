@@ -33,7 +33,7 @@ export default function App() {
           <a className="btn p" href="#contact">Get in touch</a>
           <a className="btn" href="#experience">See my experience</a>
         </div>
-        <img className="avatar" src="/photo.jpg" alt="Mohamed Awad" />
+        <img className="avatar" src={`${import.meta.env.BASE_URL}photo.jpg`} alt="Mohamed Awad" />
       </header>
 
       <main className="wrap">
