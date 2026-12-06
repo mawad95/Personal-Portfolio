@@ -60,7 +60,7 @@
 
 /* Typing effect */
 (function () {
-  var ROLES = ["Technical Support", "Product Support Engineer", "Operations Team Leader"];
+  var ROLES = ["Customer Success", "Technical Support Engineer", "Application Support", "Product Support Engineer"];
   var out = document.getElementById("typer-text");
   var i = 0, n = 0, del = false;
 
